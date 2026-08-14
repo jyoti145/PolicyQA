@@ -1,0 +1,15 @@
+{
+  "name": "policyqa",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:gemini": "node src/scripts/testGemini.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1"
+  }
+}
